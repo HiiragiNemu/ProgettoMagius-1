@@ -118,7 +118,7 @@
       },
       {
         "type": "sub",
-        "text": "活动名称汉化与整合：423 项，完成既有译名整理、缺口补译及校订。",
+        "text": "活动名称汉化与整合：423 项，完成既有译名整理、缺口补译及校订。另复原 156 期活动的关卡或选关数据（原 TSV 未收录对应分节和关卡编号，含仅可回看的内容）。",
         "url": "",
         "span": ""
       },
@@ -136,7 +136,7 @@
       },
       {
         "type": "sub",
-        "text": "历史公告正文汉化、校订与整合：3,419 篇，含已有的 74 篇中文译文。",
+        "text": "历史公告正文汉化、校订与整合：3,591 篇，含已有的 74 篇中文译文。",
         "url": "",
         "span": ""
       },
@@ -339,7 +339,7 @@
     "github_url": "https://github.com/HiiragiNemu/ProgettoMagius-1",
     "footer_marquee": true
   ,"project_notice":"作者声明：前魔法纪录剧情留存计划群主在雇佣程序员辱骂和盗窃我的劳动成果后拒绝承担责任将我侮辱为网络皇帝后退圈跑路，新任群主将我举报到f4与a社还有b站，前群管理圆周率b站ID647014264持续用自杀和抑郁等理由来威胁b站以达成下架补档它发的不实谣言视频的目标。并且每天都在举报我，不让我展示对方对我的举报行为。真相展示记录"},
-  "contribution_stats": {
+  "contribution_stats": {"updates_20261217":{"activity_data_restoration":{"additional_selection_editions":15,"all_playable_claim":false,"baseline":"puella-historia.tsv","by_type":{"ACCOMPLISH":5,"BRANCH":4,"DAILYTOWER":93,"EVENT_S":32,"SINGLERAID":16,"TOWER":4,"WITCH":2},"catalog_editions":141,"counting_rule":"按活动ID逐届去重；仅计原始回包无对应分节和关卡编号、成品有实质关卡或选关数据的期次。前后篇合计一次，含部分复原与仅可回看，不等于全部可玩，不与名称或翻译数相加。","dedupe":"eventId","excluded_with_section_and_battle_ids":5,"excluded_with_section_id_only":6,"missing_event_ids":[1168],"missing_stage_ids_and_event_id":1,"missing_stage_ids_with_event_id_reference":155,"restored_editions":156},"activity_names":{"entries":423,"unchanged":true},"as_of":"2026-12-17","contributor":"MadeInMagius","historical_announcements":{"bodies":3591,"includes_existing_chinese":74},"preserve_existing_totals":true},
     "schema": 3,
     "as_of": "2026-10-03T14:33:25.392087+08:00",
     "story": {
